@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lock PDF Slip Gaji</title>
+</head>
+<body>
+    <h1>Lock PDF Berdasarkan Excel</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <p>Upload Excel Data Acuan:</p>
+        <input type="file" name="excel" accept=".xlsx,.xls" required><br><br>
+        
+        <p>Upload ZIP berisi semua PDF:</p>
+        <input type="file" name="pdf_zip" accept=".zip" required><br><br>
+        
+        <button type="submit">Proses & Lock PDF</button>
+    </form>
+</body>
+</html>
