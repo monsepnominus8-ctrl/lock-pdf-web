@@ -3,3 +3,4 @@ pandas
 pymupdf
 gunicorn
 werkzeug
+openpyxl
